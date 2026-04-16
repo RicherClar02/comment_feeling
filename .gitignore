@@ -1,0 +1,26 @@
+# Entorno virtual
+entorno/
+venv/
+.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pdb
+
+# Django
+db.sqlite3
+*.log
+media/
+
+# HuggingFace cache (pesa muchísimo)
+.cache/
+
+# VS Code
+.vscode/
+
+# Windows
+Thumbs.db
+desktop.ini
